@@ -12,7 +12,7 @@
    PICTURE: the cover's tile wall: eight coloured tabs with icons and counts, one press to each section.
    COLOUR and TYPE: deep indigo of her original file, periwinkle support, coral accent; IBM Plex Sans Arabic.
    LAYOUT: home = cover + tiles; section view = sticky tab row, one sheet, previous/next at the foot. */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#f3f0ec,#1a1715);--sheet:light-dark(#ffffff,#24201d);--ink:light-dark(#2a221d,#efe8df);
 --mute:light-dark(#6e6258,#b5a99d);--line:light-dark(#ddd5ca,#3a312a);
 --ind:light-dark(#2b2623,#e9e2d9);--peri:light-dark(#5f5650,#cfc6bc);--peri-soft:light-dark(#f1ede8,#2e2824);--taupe:#8c8073;
@@ -624,5 +624,10 @@ footer{border-top:1px solid var(--line);display:flex;justify-content:space-betwe
 @media(max-width:700px){.evgrid{grid-template-columns:1fr}}
 </style>
 <style>.term{margin-top:30px}.term:first-of-type{margin-top:10px}.termh{font-size:clamp(22px,2.8vw,30px);padding:14px 0;border-bottom:2px solid var(--ink);margin-bottom:6px}.term .proj-group{margin-top:22px}</style>
+<style>/* always light, whatever the device or viewer theme */
+:root,:root[data-theme],:root[data-theme=dark]{color-scheme:light!important}
+.lg-l{display:none!important}.lg-d{display:block!important}
+</style>
+<meta name="color-scheme" content="light">
 </body>
 </html>
