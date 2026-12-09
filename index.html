@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ملف الإنجاز المهني — منار الربيعي</title>
+<title>ملف الإنجاز المهني</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -483,7 +483,7 @@ const route=()=>{
  document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
  menu.querySelectorAll('a').forEach(a=>a.dataset.id===(i<0?'':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  menu.classList.remove('open');mbtn.setAttribute('aria-expanded','false');
- if(i<0){home.classList.add('on');main.hidden=true;phero.hidden=true;document.title='ملف الإنجاز المهني — منار الربيعي'}
+ if(i<0){home.classList.add('on');main.hidden=true;phero.hidden=true;document.title='ملف الإنجاز المهني'}
  else{const [id,t,ic]=secs[i];home.classList.remove('on');main.hidden=false;phero.hidden=false;
   document.getElementById('ptl').textContent=t;document.getElementById('pen').textContent=EN[id];document.getElementById('pnum').textContent=num(i);document.getElementById('pcr').textContent=t;document.getElementById('pic').innerHTML=svg(ic);
   document.getElementById('p-'+id).classList.add('on');
